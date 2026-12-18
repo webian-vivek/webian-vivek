@@ -21,4 +21,4 @@ Each one runs with `docker compose up`, has unit and integration tests in CI, an
 ### Contact
 
 - LinkedIn: <!-- add your LinkedIn URL -->
-- Email: <!-- add the email you want recruiters to use -->
+- Email: vivek.athsoft@gmail.com <!-- add the email you want recruiters to use -->
