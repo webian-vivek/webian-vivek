@@ -1,16 +1,24 @@
-## Hi there 👋
+### Hi, I'm <!-- your name --> 👋
 
-<!--
-**webian-vivek/webian-vivek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend developer with **4.5 years** of experience in **.NET, C# and SQL Server**. I build reliable APIs and background services: messaging, multi-tenancy, workflows, and the tests and observability that keep them running.
 
-Here are some ideas to get you started:
+**Stack:** .NET 10 · ASP.NET Core · EF Core · SQL Server · RabbitMQ · Redis · Hangfire · Docker · GitHub Actions · OpenTelemetry
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Featured projects
+
+| Project | What it shows |
+| --- | --- |
+| [**DistributedNotificationService**](https://github.com/webian-vivek/DistributedNotificationService) | Email, SMS and push through RabbitMQ, with Polly retries, a dead-letter queue, Redis idempotency keys, scheduled and bulk sending, and OpenTelemetry tracing from API to worker. |
+| [**MultiTenantSaaSPlatform**](https://github.com/webian-vivek/MultiTenantSaaSPlatform) | Tenant isolation with EF Core global query filters, JWT roles and policies, Razorpay subscriptions with signed webhooks, per-tenant rate limits, and Redis usage counters. |
+| [**EnterpriseHRManagementSystem**](https://github.com/webian-vivek/EnterpriseHRManagementSystem) | Multi-level leave approvals with a state machine, configurable approval rules, transactions and concurrency tokens, an audit trail, and emails sent through the notification service. |
+
+Each one runs with `docker compose up`, has unit and integration tests in CI, and a README that explains the design decisions.
+
+---
+
+### Contact
+
+- LinkedIn: <!-- add your LinkedIn URL -->
+- Email: <!-- add the email you want recruiters to use -->
