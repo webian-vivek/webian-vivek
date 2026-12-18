@@ -1,6 +1,6 @@
 ### Hi, I'm <!-- your name --> 👋
 
-Backend developer with **4.5 years** of experience in **.NET, C# and SQL Server**. I build reliable APIs and background services: messaging, multi-tenancy, workflows, and the tests and observability that keep them running.
+Full stack developer working with **.NET, C# and SQL Server since 2022**. On the backend I build reliable APIs and background services: messaging, multi-tenancy, workflows, and the tests and observability that keep them running.
 
 **Stack:** .NET 10 · ASP.NET Core · EF Core · SQL Server · RabbitMQ · Redis · Hangfire · Docker · GitHub Actions · OpenTelemetry
 
